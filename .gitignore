@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+dados_api.json
+Pipfile
+Pipfile.lock
